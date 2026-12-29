@@ -1,16 +1,16 @@
-/* HEADER: finished example.
-   Sizes marked "check" are my guesses: replace them with the layout's numbers. */
+/* шапка */
 
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 40px; /* check */
+  padding: 92px 50px 96px;
+  font-size: 18px;
 }
 
 .header__links-list {
   display: flex;
-  gap: 30px; /* check */
+  gap: 32px;
   list-style: circle;
 }
 
@@ -18,63 +18,68 @@
   list-style: none;
 }
 
-.header__link_active {
-  text-decoration: none;
-}
-
 .header__logo {
   display: block;
-  width: 120px; /* check */
+  width: 136px;
 }
 
 .header__logo-image {
   display: block;
 }
 
-/* shared by the header and the footer */
+.header__address {
+  justify-self: end;
+  padding-right: 20px;
+}
+
+/* адрес: общий для шапки и подвала */
+
 .address {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 1px;
+  max-width: 239px;
   font-style: normal;
 }
 
-.header__address {
-  justify-self: end;
-  max-width: 200px; /* check */
+.address__text {
+  line-height: 1.35;
 }
 
-/* COVER: finished example */
+/* обложка */
 
 .cover {
   position: relative;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 600px; /* check */
-  padding: 40px; /* check */
+  min-height: 757px;
+  padding: 154px 50px 50px;
   color: #fff;
   background: url(../images/cover.jpg) center / cover no-repeat;
 }
 
-/* the dark layer: used on the cover and on every card */
 .overlay {
   position: absolute;
   inset: 0;
-  background-color: rgb(0 0 0 / 0.4); /* check */
-}
-
-/* z-index lifts the text above the dark layer */
-.cover__title,
-.cover__description {
-  position: relative;
-  z-index: 1;
+  background-color: rgb(0 0 0 / 0.5);
 }
 
 .cover__title {
-  font-size: 120px; /* check */
-  line-height: 1; /* check */
+  z-index: 1;
+  font-weight: bold;
+  font-size: 100px;
+  line-height: 1.35;
   text-transform: uppercase;
+}
+
+.letter-spacing-extended {
+  letter-spacing: 0.3em;
+}
+
+.no-letter-spacing {
+  letter-spacing: 0;
 }
 
 .aligned-text {
@@ -94,78 +99,180 @@
 }
 
 .cover__description {
+  z-index: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font-size: 22px;
+  text-transform: uppercase;
 }
 
 .cover__description-text {
-  word-spacing: 10px; /* check */
+  word-spacing: 18px;
 }
 
 .bet-button {
-  border: 1px solid #fff; /* check */
-  padding: 15px 30px; /* check */
+  border: 1px solid #fff;
+  padding: 12px 31px;
   color: inherit;
+  text-transform: inherit;
   background: transparent;
   cursor: pointer;
 }
 
-/* LOTS: your turn (part 2). Write the properties under each hint. */
+/* общий заголовок секций */
+
+.section-title {
+  font-weight: bold;
+  font-size: 40px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* лоты */
 
 .lots {
-  /* space inside: padding */
+  padding: 180px 24px 0;
+  font-size: 20px;
+}
+
+.lots__heading {
+  padding: 0 40px 26px;
 }
 
 .lots__card-list {
-  /* cards in a row that can wrap: display, flex-wrap, gap */
-  /* no bullets: list-style */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
 }
 
 .lots__card-list-item {
-  /* size of one card: width, min-height */
+  width: 334px;
+  min-height: 596px;
 }
 
 .card-link {
-  /* full height of the card: display and height */
-  /* no underline: text-decoration */
+  display: block;
+  height: 100%;
+  text-decoration: none;
 }
 
 .card {
-  position: relative; /* keeps the dark layer inside the card */
-  /* the same tricks as .cover: display, flex-direction, color */
-  /* also: height: 100%, padding, background-size, background-position */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+  height: 100%;
+  padding: 50px 40px 48px;
+  color: #fff;
+  background-position: center;
+  background-size: cover;
 }
 
 .card_type_film {
-  background-image: url(../images/card-lot-01.jpg); /* check that the picture matches */
+  background-image: url(../images/card-lot-01.jpg);
 }
 
-/* add .card_type_book and .card_type_picture here */
+.card_type_book {
+  background-image: url(../images/card-lot-02.jpg);
+}
 
-.card__title,
+.card_type_picture {
+  background-image: url(../images/card-lot-03.jpg);
+}
+
+.card__title {
+  z-index: 1;
+  font-size: 22px;
+  line-height: 1.18;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
 .card__text {
-  /* lift the text above the overlay: look at .cover__title */
+  z-index: 1;
+  line-height: 1.2;
 }
 
-/* ABOUT: your turn (part 3) */
+.lots__look-more-link {
+  display: inline-block;
+  margin: 30px 40px 0;
+}
+
+/* об аукционе */
 
 .about {
-  /* two columns: display and grid-template-columns.
-     Left = the width of one card, right = 1fr */
+  display: grid;
+  grid-template-columns: 334px 1fr;
+  gap: 25px;
+  padding: 154px 24px 0;
 }
 
 .about__logo {
-  /* black circle: width, height, border-radius, background-color */
-  /* logo in the middle of it: display, justify-content, align-items */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: #000;
+}
+
+.about__logo-image {
+  width: 148px;
+}
+
+.about__title {
+  padding: 101px 0 99px;
 }
 
 .about__text {
-  /* space between the paragraphs: display, flex-direction, gap */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 690px;
+  font-size: 20px;
+  line-height: 1.2;
 }
 
-/* FOOTER: your turn (part 4) */
+/* подвал */
 
 .footer {
-  /* three columns, like .header */
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: start;
+  padding: 182px 50px 87px;
+  font-size: 18px;
+}
+
+.footer__menu-list {
+  list-style: none;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.footer__social-list {
+  display: flex;
+  justify-content: flex-end;
+  gap: 48px;
+  list-style: none;
+}
+
+.footer__social-link {
+  display: block;
+  width: 48px;
+}
+
+.footer__social-icon {
+  display: block;
+}
+
+/* текущая страница в меню шапки и подвала */
+
+.header__link_active,
+.footer__menu-link_active {
+  text-decoration: none;
 }
