@@ -44,17 +44,128 @@
   max-width: 200px; /* check */
 }
 
-/* TODO Step 5: cover.
-   Hints: position: relative; min-height; background with ../images/cover.jpg */
+/* COVER: finished example */
 
-/* TODO: overlay (used on the cover and on every card).
-   Hints: position: absolute; inset: 0; a see-through background colour */
+.cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 600px; /* check */
+  padding: 40px; /* check */
+  color: #fff;
+  background: url(../images/cover.jpg) center / cover no-repeat;
+}
 
-/* TODO Step 6: lots and cards.
-   Hints: flex with flex-wrap and gap; background-size: cover */
+/* the dark layer: used on the cover and on every card */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 0.4); /* check */
+}
 
-/* TODO Step 7: about.
-   Hints: grid, left column = the width of one card, right column = 1fr */
+/* z-index lifts the text above the dark layer */
+.cover__title,
+.cover__description {
+  position: relative;
+  z-index: 1;
+}
 
-/* TODO Step 8: footer.
-   Hint: a grid with three columns, like the header */
+.cover__title {
+  font-size: 120px; /* check */
+  line-height: 1; /* check */
+  text-transform: uppercase;
+}
+
+.aligned-text {
+  display: block;
+}
+
+.aligned-text_left {
+  text-align: left;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.cover__description {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cover__description-text {
+  word-spacing: 10px; /* check */
+}
+
+.bet-button {
+  border: 1px solid #fff; /* check */
+  padding: 15px 30px; /* check */
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* LOTS: your turn (part 2). Write the properties under each hint. */
+
+.lots {
+  /* space inside: padding */
+}
+
+.lots__card-list {
+  /* cards in a row that can wrap: display, flex-wrap, gap */
+  /* no bullets: list-style */
+}
+
+.lots__card-list-item {
+  /* size of one card: width, min-height */
+}
+
+.card-link {
+  /* full height of the card: display and height */
+  /* no underline: text-decoration */
+}
+
+.card {
+  position: relative; /* keeps the dark layer inside the card */
+  /* the same tricks as .cover: display, flex-direction, color */
+  /* also: height: 100%, padding, background-size, background-position */
+}
+
+.card_type_film {
+  background-image: url(../images/card-lot-01.jpg); /* check that the picture matches */
+}
+
+/* add .card_type_book and .card_type_picture here */
+
+.card__title,
+.card__text {
+  /* lift the text above the overlay: look at .cover__title */
+}
+
+/* ABOUT: your turn (part 3) */
+
+.about {
+  /* two columns: display and grid-template-columns.
+     Left = the width of one card, right = 1fr */
+}
+
+.about__logo {
+  /* black circle: width, height, border-radius, background-color */
+  /* logo in the middle of it: display, justify-content, align-items */
+}
+
+.about__text {
+  /* space between the paragraphs: display, flex-direction, gap */
+}
+
+/* FOOTER: your turn (part 4) */
+
+.footer {
+  /* three columns, like .header */
+}

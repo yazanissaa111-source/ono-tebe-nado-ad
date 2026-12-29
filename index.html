@@ -36,20 +36,62 @@
     </header>
 
     <main>
-      <!-- TODO Step 5: div.overlay, h1.cover__title with a span for each word,
-           div.cover__description with a paragraph and button.bet-button -->
-      <section class="cover"></section>
+      <!-- COVER: finished example -->
+      <section class="cover">
+        <div class="overlay"></div>
+        <h1 class="cover__title">
+          <span class="aligned-text aligned-text_left">Оно</span>
+          <span class="aligned-text aligned-text_center">тебе</span>
+          <span class="aligned-text aligned-text_right">надо</span>
+        </h1>
+        <div class="cover__description">
+          <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
+          <button class="bet-button" type="button">Сделать ставку</button>
+        </div>
+      </section>
 
-      <!-- TODO Step 6: h2.lots__heading, ul.lots__card-list with 3 cards,
-           a.lots__look-more-link. One card: li > a.card-link > article.card -->
-      <section class="lots"></section>
+      <!-- LOTS: your turn (parts 1 and 2) -->
+      <section class="lots">
+        <h2 class="lots__heading">Лоты</h2>
+        <ul class="lots__card-list">
+          <li class="lots__card-list-item">
+            <a class="card-link" href="#">
+              <article class="card card_type_film">
+                <div class="overlay"></div>
+                <h3 class="card__title">ЗАГОЛОВОК ИЗ МАКЕТА</h3>
+                <p class="card__text">Текст из макета</p>
+              </article>
+            </a>
+          </li>
+          <!-- PART 1: copy the whole <li> above two times.
+               Change card_type_film to card_type_book, then to card_type_picture.
+               Put in the texts from the layout. -->
+        </ul>
+        <a class="lots__look-more-link" href="#">посмотреть больше</a>
+      </section>
 
-      <!-- TODO Step 7: two div.about__column.
-           Left: the logo in a black circle. Right: h2.about__title and div.about__text -->
-      <section class="about"></section>
+      <!-- ABOUT: your turn (part 3) -->
+      <section class="about">
+        <div class="about__column">
+          <div class="about__logo">
+            <!-- PART 3: add the image ./images/logo-white.svg, class about__logo-image -->
+          </div>
+        </div>
+        <div class="about__column">
+          <h2 class="about__title">Об аукционе</h2>
+          <div class="about__text">
+            <!-- PART 3: add two <p> with the texts from the layout -->
+          </div>
+        </div>
+      </section>
     </main>
 
-    <!-- TODO Step 8: address.address, nav.footer__menu, ul.footer__social-list -->
-    <footer class="footer"></footer>
+    <!-- FOOTER: your turn (part 4) -->
+    <footer class="footer">
+      <!-- PART 4:
+           1. Copy <address> from the header, but remove the class header__address.
+           2. Add <nav class="footer__menu"> with a list, like the menu in the header.
+           3. Add <ul class="footer__social-list"> with 3 image links: yt.svg, vk.svg, pinterest.svg -->
+    </footer>
   </body>
 </html>
