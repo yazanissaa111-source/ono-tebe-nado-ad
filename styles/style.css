@@ -1,1 +1,60 @@
-/* место для вашего кода */
+/* HEADER: finished example.
+   Sizes marked "check" are my guesses: replace them with the layout's numbers. */
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  padding: 40px; /* check */
+}
+
+.header__links-list {
+  display: flex;
+  gap: 30px; /* check */
+  list-style: circle;
+}
+
+.header__links-list-item_no-bullit {
+  list-style: none;
+}
+
+.header__link_active {
+  text-decoration: none;
+}
+
+.header__logo {
+  display: block;
+  width: 120px; /* check */
+}
+
+.header__logo-image {
+  display: block;
+}
+
+/* shared by the header and the footer */
+.address {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-style: normal;
+}
+
+.header__address {
+  justify-self: end;
+  max-width: 200px; /* check */
+}
+
+/* TODO Step 5: cover.
+   Hints: position: relative; min-height; background with ../images/cover.jpg */
+
+/* TODO: overlay (used on the cover and on every card).
+   Hints: position: absolute; inset: 0; a see-through background colour */
+
+/* TODO Step 6: lots and cards.
+   Hints: flex with flex-wrap and gap; background-size: cover */
+
+/* TODO Step 7: about.
+   Hints: grid, left column = the width of one card, right column = 1fr */
+
+/* TODO Step 8: footer.
+   Hint: a grid with three columns, like the header */
